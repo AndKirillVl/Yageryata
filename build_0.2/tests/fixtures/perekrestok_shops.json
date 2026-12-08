@@ -1,0 +1,9 @@
+{"content": {"items": [
+  {"id": 1235, "title": "Аркадия", "address": "г Москва, Большой Овчинниковский пер, 16", "isCatalogAvailable": true,
+   "location": {"type": "Point", "coordinates": [37.63002252, 55.74466361]}},
+  {"id": 2001, "title": "Пенза Центр", "address": "г Пенза, ул Московская, 10", "isCatalogAvailable": true,
+   "location": {"type": "Point", "coordinates": [45.0190, 53.1960]}},
+  {"id": 2002, "title": "Закрыт для каталога", "address": "г Пенза, ул Кирова, 1", "isCatalogAvailable": false,
+   "location": {"type": "Point", "coordinates": [45.0183, 53.1950]}},
+  {"title": "без id"}
+], "paginator": {"step": 3, "current": 1, "nextPageExists": false}}}

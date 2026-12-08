@@ -1,0 +1,15 @@
+{"content": {"textQuery": "молоко", "totalProductCount": 5, "products": [
+  {"id": 30983, "title": "Молоко питьевое ультрапастеризованное 3.2% Пр!ст, 970мл",
+   "masterData": {"plu": "3431579", "slug": "moloko-pitevoe-ultrapasterizovannoe-3-2-pr-st-970ml", "weight": 970, "volume": 970},
+   "category": {"id": 370, "title": "Молоко, сметана"}, "balanceState": "many",
+   "priceTag": {"price": 8999, "grossPrice": null}},
+  {"id": 30984, "title": "Молоко Молочный знак 3.2%, 973мл",
+   "masterData": {"plu": "3431580", "slug": "moloko-molochnyj-znak-973ml", "weight": 973, "volume": 973},
+   "primaryCategory": {"id": 370}, "balanceState": "few",
+   "priceTag": {"price": 10299, "grossPrice": 10999}},
+  {"id": 30985, "title": "Молоко сгущённое 380г", "masterData": {"plu": "3431581", "slug": "sguschenka"},
+   "category": {"id": 371}, "balanceState": "none", "priceTag": {"price": 15000, "grossPrice": 15000}},
+  {"id": 30986, "title": "Товар без цены", "masterData": {"plu": "1"}, "priceTag": {"price": null}},
+  {"id": 30987, "masterData": {"plu": "2"}, "priceTag": {"price": 100}},
+  {"id": 30988, "title": "Товар без ссылки", "priceTag": {"price": 5000}}
+]}}
