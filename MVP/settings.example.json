@@ -1,0 +1,6 @@
+{
+  "proxy": "",
+  "timeout_sec": 15,
+  "results_per_store": 20,
+  "min_interval_sec": 0.5
+}
